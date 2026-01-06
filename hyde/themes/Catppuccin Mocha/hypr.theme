@@ -1,0 +1,38 @@
+$HOME/.config/hypr/themes/theme.conf|> $HOME/.config/hypr/themes/colors.conf
+exec = gsettings set org.gnome.desktop.interface icon-theme 'Tela-circle-dracula'
+exec = gsettings set org.gnome.desktop.interface gtk-theme 'Catppuccin-Mocha'
+exec = gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+
+general {
+    gaps_in = 3
+    gaps_out = 12
+    border_size = 1
+    col.active_border = rgba(66ccffcc) rgba(66ccffcc) 0deg   # Lighter neon blue for active border
+    col.inactive_border = rgba(b0b0b0cc) rgba(b0b0b0cc) 0deg # Grey for inactive border
+    layout = dwindle
+    resize_on_border = true
+}
+
+group {
+    col.border_active = rgba(66ccffcc) rgba(66ccffcc) 0deg   # Lighter neon blue for active border
+    col.border_inactive = rgba(b0b0b0cc) rgba(b0b0b0cc) 0deg # Grey for inactive border
+    col.border_locked_active = rgba(66ccffcc) rgba(66ccffcc) 0deg
+    col.border_locked_inactive = rgba(b0b0b0cc) rgba(b0b0b0cc) 0deg
+}
+
+decoration {
+    rounding = 6
+    drop_shadow = true
+
+    blur {
+        enabled = yes
+        size = 4
+        passes = 4
+        new_optimizations = on
+        ignore_opacity = on
+        xray = false
+    }
+}
+
+layerrule = blur,waybar
+

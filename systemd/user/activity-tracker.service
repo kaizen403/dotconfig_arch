@@ -1,0 +1,12 @@
+[Unit]
+Description=Activity Tracker Service
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/home/kaizen/.local/bin/activity-tracker.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

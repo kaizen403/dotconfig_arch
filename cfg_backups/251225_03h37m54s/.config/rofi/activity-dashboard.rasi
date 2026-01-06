@@ -1,0 +1,77 @@
+
+* {
+    bg: #000000CC;
+    bg-alt: #1a1a1aDD;
+    fg: #ffffff;
+    fg-alt: #cccccc;
+    accent: #ffffff;
+    border-color: #333333;
+    
+    background-color: transparent;
+    text-color: @fg;
+    font: "Geist 11";
+}
+
+window {
+    transparency: "real";
+    background-color: @bg;
+    border: 2px;
+    border-color: @border-color;
+    border-radius: 12px;
+    width: 700px;
+    padding: 25px;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [message, listview];
+    spacing: 20px;
+}
+
+message {
+    background-color: @bg-alt;
+    border: 0px;
+    border-radius: 10px;
+    padding: 20px;
+    text-color: @fg;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+listview {
+    background-color: transparent;
+    columns: 1;
+    lines: 10;
+    spacing: 10px;
+    cycle: false;
+    scrollbar: true;
+}
+
+scrollbar {
+    width: 4px;
+    border: 0;
+    handle-width: 8px;
+    handle-color: @fg;
+    background-color: @bg-alt;
+    border-radius: 4px;
+}
+
+element {
+    background-color: @bg-alt;
+    text-color: @fg;
+    border-radius: 8px;
+    padding: 15px 18px;
+}
+
+element selected {
+    background-color: @fg;
+    text-color: @bg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}

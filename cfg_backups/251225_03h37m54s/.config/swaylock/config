@@ -1,0 +1,35 @@
+screenshots
+clock
+indicator
+indicator-radius=180
+indicator-thickness=10
+effect-blur=10x3
+effect-vignette=0.8:0.8
+effect-pixelate=5
+fade-in=0.3
+
+# Navy blue and black theme
+ring-color=1a365d
+ring-ver-color=2c5282
+ring-wrong-color=9b2c2c
+ring-clear-color=1a365d
+key-hl-color=3182ce
+bs-hl-color=9b2c2c
+line-color=00000000
+inside-color=0a0a0f99
+inside-ver-color=0d1117cc
+inside-wrong-color=1a0a0acc
+inside-clear-color=0a0a0f99
+separator-color=00000000
+
+text-color=ffffff
+text-ver-color=ffffff
+text-wrong-color=ff6b6b
+text-clear-color=ffffff
+
+font=Fira Code:style=Bold Italic
+font-size=32
+
+# Line 1: Time + Day, Line 2: Month + Date
+timestr=%I:%M %p  •  %A
+datestr=%B %d

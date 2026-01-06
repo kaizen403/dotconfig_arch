@@ -1,0 +1,59 @@
+{
+  "context_servers": {
+    "mcp-server-firecrawl": {
+      "enabled": true,
+      "settings": {
+        "firecrawl_api_key": "fc-4b857eed86a04411922f7d93e413d697"
+      }
+    }
+  },
+  "ui_font_weight": 400.0,
+  "buffer_line_height": "comfortable",
+  "buffer_font_weight": 450.0,
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "ui_font_family": ".ZedSans",
+  "icon_theme": "Monospace Icon Theme - Dark",
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
+  "agent": {
+    "default_profile": "write",
+    "always_allow_tool_actions": true,
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "claude-opus-4.5"
+    },
+    "mcp_servers": {
+      "render": {
+        "transport": {
+          "type": "sse",
+          "url": "https://mcp.render.com/mcp",
+          "headers": {
+            "Authorization": "Bearer rnd_J2EaUxykGZKk1dyx1NSekNN9BTSO"
+          }
+        }
+      },
+      "firecrawl": {
+        "transport": {
+          "type": "sse",
+          "url": "https://mcp.firecrawl.dev/YOUR_FIRECRAWL_API_KEY/v2/mcp"
+        }
+      },
+      "svgmaker": {
+        "command": "npx",
+        "args": ["-y", "@genwave/svgmaker-mcp"],
+        "env": {
+          "SVGMAKER_API_KEY": "svgmaker-io47594d830a0ff452"
+        }
+      }
+    }
+  },
+  "vim_mode": false,
+  "ui_font_size": 17.0,
+  "buffer_font_size": 14,
+  "theme": {
+    "mode": "system",
+    "light": "supaglass",
+    "dark": "One Dark"
+  }
+}

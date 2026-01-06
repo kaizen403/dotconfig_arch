@@ -1,0 +1,9 @@
+
+[Default Applications]
+inode/directory=org.gnome.Nautilus.desktop
+x-scheme-handler/expo-orbit=expo-orbit.desktop
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+text/html=firefox.desktop
+x-scheme-handler/cloudflare-warp=cloudflare-warp.desktop
+application/x-gnome-saved-search=org.gnome.Nautilus.desktop

@@ -1,0 +1,123 @@
+# Cache directories and large files
+**/Cache/
+**/Code Cache/
+**/.cache/
+**/cache/
+
+# Application specific cache
+rstudio/Cache/
+rstudio/Code Cache/
+Code/Cache/
+Code/Code Cache/
+Code - OSS/Cache/
+Code - OSS/Code Cache/
+Cursor/Cache/
+Cursor/Code Cache/
+Windsurf/Cache/
+Windsurf/Code Cache/
+chromium/Default/Cache/
+google-chrome-for-testing/
+
+# Wallpapers - Keep only one per theme (alphabetically first)
+# Catppuccin Latte
+hyde/themes/Catppuccin Latte/wallpapers/*
+!hyde/themes/Catppuccin Latte/wallpapers/abstract_blured.jpg
+
+# Catppuccin Mocha
+hyde/themes/Catppuccin Mocha/wallpapers/*
+!hyde/themes/Catppuccin Mocha/wallpapers/1 rain_world.png
+
+# Decay Green
+hyde/themes/Decay Green/wallpapers/*
+!hyde/themes/Decay Green/wallpapers/arcade_decay_red.png
+
+# Edge Runner
+hyde/themes/Edge Runner/wallpapers/*
+!hyde/themes/Edge Runner/wallpapers/cyberpunk_dave.png
+
+# Frosted Glass
+hyde/themes/Frosted Glass/wallpapers/*
+!hyde/themes/Frosted Glass/wallpapers/blue_desert.png
+
+# Graphite Mono
+hyde/themes/Graphite Mono/wallpapers/*
+!hyde/themes/Graphite Mono/wallpapers/chainsawman_sketch.png
+
+# Gruvbox Retro
+hyde/themes/Gruvbox Retro/wallpapers/*
+!hyde/themes/Gruvbox Retro/wallpapers/finalizer.png
+
+# Material Sakura
+hyde/themes/Material Sakura/wallpapers/*
+!hyde/themes/Material Sakura/wallpapers/material_pastel_1.jpg
+
+# Nordic Blue
+hyde/themes/Nordic Blue/wallpapers/*
+!hyde/themes/Nordic Blue/wallpapers/forest.jpg
+
+# Rosé Pine
+hyde/themes/Rosé Pine/wallpapers/*
+!hyde/themes/Rosé Pine/wallpapers/burning_cherry.jpeg
+
+# Synth Wave
+hyde/themes/Synth Wave/wallpapers/*
+!hyde/themes/Synth Wave/wallpapers/beach.jpg
+
+# Tokyo Night
+hyde/themes/Tokyo Night/wallpapers/*
+!hyde/themes/Tokyo Night/wallpapers/cat_lofi_cafe.jpg
+
+# Large binary files
+*.db-wal
+*.db-shm
+
+# Session and temporary files
+session/
+**/*.tmp
+
+# IDE/Editor runtime files
+**/GPUCache/
+**/DawnGraphiteCache/
+**/DawnWebGPUCache/
+**/Service Worker/
+**/Local Storage/
+**/Session Storage/
+**/WebStorage/
+**/CachedData/
+**/CachedProfilesData/
+**/CachedExtensionVSIXs/
+**/logs/
+**/globalStorage/
+**/workspaceStorage/
+**/chatSessions/
+**/History/
+**/*.lock
+**/*.log
+**/DIPS-wal
+**/QuotaManager-journal
+
+# Sensitive credentials and authentication
+**/credentials.db
+**/access_tokens.db
+**/*token*.db
+**/upload.token
+**/*.pem
+**/*.key
+!**/keybindings.*
+!**/keymap.*
+!**/keymaps.*
+!**/keybindhint.*
+!**/*keyboard*
+!**/*key_bindings*
+**/*secret*
+**/*password*
+!**/passwords.txt
+**/passkey_*
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+Kiro/User/globalStorage/kiro.kiroagent/dev_data/tokens_generated.jsonl
+
+# Submodule changes
+waybar/

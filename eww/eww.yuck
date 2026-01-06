@@ -1,0 +1,101 @@
+; Todo, Pomodoro, Menu and Power Widgets
+
+(defvar new-todo "")
+
+; Todo polling - returns JSON array
+(defpoll todos :interval "1s"
+  `~/.config/eww/scripts/todo.sh list`)
+
+; Pomodoro polling  
+(defpoll pomo :interval "1s"
+  `~/.config/eww/scripts/pomodoro.sh status`)
+
+; ============ MENU WIDGET ============
+
+(defwidget menu-widget []
+  (box :class "menu-container" :orientation "v" :space-evenly false :spacing 6
+    (button :class "menu-item" :onclick "eww close menu && eww open todo" "Todo")
+    (button :class "menu-item" :onclick "eww close menu && eww open pomodoro" "Pomodoro")
+    (button :class "menu-item" :onclick "eww close menu; gnumeric '/home/kaizen/Downloads/Copy of (Imperium Acquisition) War Map 2026.xlsx' &" "War Map")))
+
+; ============ POWER MENU WIDGET ============
+
+(defwidget power-widget []
+  (box :class "power-container" :orientation "v" :space-evenly false :spacing 8
+    (button :class "power-item" :onclick "loginctl lock-session && eww close power; hyprctl dispatch submap reset" "Lock")
+    (button :class "power-item" :onclick "systemctl suspend && eww close power; hyprctl dispatch submap reset" "Sleep")
+    (button :class "power-item logout" :onclick "loginctl terminate-session $XDG_SESSION_ID; eww close power; hyprctl dispatch submap reset" "Logout")
+    (button :class "power-item shutdown" :onclick "systemctl poweroff" "Shutdown")
+    (button :class "power-item reboot" :onclick "systemctl reboot" "Reboot")))
+
+; ============ TODO WIDGET ============
+
+(defwidget todo-card [text]
+  (box :class "todo-card" :space-evenly false
+    (label :class "todo-text" :text text :hexpand true :xalign 0 :wrap true)
+    (button :class "todo-delete" :onclick "~/.config/eww/scripts/todo.sh delete '${text}'" "x")))
+
+(defwidget todo-widget []
+  (box :class "widget-container" :orientation "v" :space-evenly false :spacing 10
+    (box :class "widget-header" :space-evenly false
+      (label :class "widget-title" :text "Todo" :hexpand true)
+      (button :class "widget-close" :onclick "eww close todo; hyprctl dispatch submap reset" "x"))
+    (box :class "todo-input-box" :space-evenly false :spacing 8
+      (input :class "todo-input" 
+             :value new-todo
+             :onchange "eww update new-todo='{}'"
+             :onaccept "~/.config/eww/scripts/todo.sh add '{}' && eww update new-todo=''"
+             :hexpand true)
+      (button :class "todo-add" :onclick "~/.config/eww/scripts/todo.sh add '${new-todo}' && eww update new-todo=''" "+"))
+    (scroll :vscroll true :hscroll false :height 220 :vexpand true
+      (box :class "todo-list" :orientation "v" :space-evenly false :spacing 6
+        (for item in todos
+          (todo-card :text item))))))
+
+; ============ POMODORO WIDGET ============
+
+(defwidget pomodoro-widget []
+  (box :class "widget-container" :orientation "v" :space-evenly false :spacing 10
+    (box :class "widget-header" :space-evenly false
+      (label :class "widget-title" :text "Pomodoro" :hexpand true)
+      (button :class "widget-close" :onclick "eww close pomodoro; hyprctl dispatch submap reset" "x"))
+    (label :class "pomo-mode" :text {pomo != "" ? pomo.mode : "work"})
+    (label :class "pomo-time" :text {pomo != "" ? pomo.time : "25:00"})
+    (box :class "pomo-controls" :space-evenly false :spacing 12 :halign "center"
+      (button :class "pomo-play" :onclick "~/.config/eww/scripts/pomodoro.sh toggle" 
+        {pomo != "" && pomo.status == "running" ? "||" : "▶"})
+      (button :class "pomo-reset" :onclick "~/.config/eww/scripts/pomodoro.sh reset" "↻"))))
+
+; ============ WINDOWS ============
+
+(defwindow menu
+  :monitor 0
+  :geometry (geometry :x "0px" :y "40px" :width "140px" :height "150px" :anchor "top center")
+  :stacking "overlay"
+  :exclusive false
+  :focusable true
+  (menu-widget))
+
+(defwindow power
+  :monitor 0
+  :geometry (geometry :x "0px" :y "40px" :width "140px" :height "200px" :anchor "top right")
+  :stacking "overlay"
+  :exclusive false
+  :focusable true
+  (power-widget))
+
+(defwindow todo
+  :monitor 0
+  :geometry (geometry :x "-150px" :y "40px" :width "300px" :height "350px" :anchor "top center")
+  :stacking "overlay"
+  :exclusive false
+  :focusable true
+  (todo-widget))
+
+(defwindow pomodoro
+  :monitor 0
+  :geometry (geometry :x "150px" :y "40px" :width "180px" :height "200px" :anchor "top center")
+  :stacking "overlay"
+  :exclusive false
+  :focusable true
+  (pomodoro-widget))

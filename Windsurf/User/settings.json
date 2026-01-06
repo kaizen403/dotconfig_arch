@@ -1,0 +1,18 @@
+{
+    "editor.codeActionsOnSave": {
+
+    },
+    "editor.fontSize": 16,
+    "editor.fontFamily": "'JetBrains Mono', 'monospace', monospace",
+    "editor.minimap.sectionHeaderFontSize": 14,
+    "debug.console.fontSize": 15,
+    "files.autoSave": "afterDelay",
+    "workbench.sash.size": 6,
+    "workbench.tree.indent": 20,
+    "editor.fontLigatures": false,
+    "window.zoomLevel": 1,
+    "amazonQ.suppressPrompts": {
+        "amazonQChatDisclaimer": true
+    },
+    "workbench.colorTheme": "Owlet (Charcoal)"
+}

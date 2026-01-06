@@ -1,0 +1,42 @@
+# Zathura Configuration - Clean & Dark
+
+# UI Settings
+set guioptions ""  # No status bar, no scrollbars
+set statusbar-home-tilde true
+set window-title-basename true
+
+# Colors - Catppuccin Mocha + Neon Blue
+set default-bg "#11111b"
+set default-fg "#cdd6f4"
+
+set statusbar-bg "#11111b"
+set statusbar-fg "#cdd6f4"
+
+set inputbar-bg "#11111b"
+set inputbar-fg "#cdd6f4"
+
+set notification-error-bg "#f38ba8"
+set notification-error-fg "#11111b"
+
+set notification-warning-bg "#fab387"
+set notification-warning-fg "#11111b"
+
+set highlight-color "rgba(102, 204, 255, 0.5)"
+set highlight-active-color "rgba(102, 204, 255, 0.7)"
+
+set completion-highlight-bg "#313244"
+set completion-highlight-fg "#cdd6f4"
+
+set completion-bg "#1e1e2e"
+set completion-fg "#cdd6f4"
+
+set notification-bg "#1e1e2e"
+set notification-fg "#cdd6f4"
+
+# Recolor (Dark Mode for PDFs)
+set recolor "true"
+set recolor-lightcolor "#11111b"  # Background
+set recolor-darkcolor "#cdd6f4"   # Text/Lines
+
+# Behavior
+set selection-clipboard clipboard

@@ -1,0 +1,14 @@
+2026/01/04-01:05:34.287 2dec9 Reusing MANIFEST /home/kaizen/.config/chromium/Default/IndexedDB/chrome-extension_oocalimimngaihdkbihfgmpkcpnmlaoa_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/04-01:05:34.288 2dec9 Recovering log #137
+2026/01/04-01:05:34.288 2dec9 Reusing old log /home/kaizen/.config/chromium/Default/IndexedDB/chrome-extension_oocalimimngaihdkbihfgmpkcpnmlaoa_0.indexeddb.leveldb/000137.log 
+2026/01/04-01:05:34.289 2dec9 Delete type=2 #135
+2026/01/04-01:05:34.319 2decc Level-0 table #142: started
+2026/01/04-01:05:34.328 2decc Level-0 table #142: 974 bytes OK
+2026/01/04-01:05:34.337 2decc Delete type=0 #137
+2026/01/04-01:05:34.338 2dec9 Manual compaction at level-0 from '\x00'\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00(\x00\x00\x00' @ 0 : 0; will stop at '\x00'\x00\x00\x05' @ 1408 : 1
+2026/01/04-01:05:34.338 2dec9 Compacting 1@0 + 1@1 files
+2026/01/04-01:05:34.344 2dec9 Generated table #143@0: 91 keys, 1929 bytes
+2026/01/04-01:05:34.344 2dec9 Compacted 1@0 + 1@1 files => 1929 bytes
+2026/01/04-01:05:34.359 2dec9 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/04-01:05:34.360 2dec9 Delete type=2 #142
+2026/01/04-01:05:34.360 2dec9 Manual compaction at level-0 from '\x00'\x00\x00\x05' @ 1408 : 1 .. '\x00(\x00\x00\x00' @ 0 : 0; will stop at (end)

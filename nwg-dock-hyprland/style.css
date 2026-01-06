@@ -1,0 +1,49 @@
+window {
+    background: rgba(17, 17, 27, 0.7);
+    border-radius: 16px;
+    border-style: none;
+}
+
+#box {
+    padding: 6px 12px;
+}
+
+#active {
+    border-bottom: solid 2px;
+    border-color: #f5c2e7;
+}
+
+button, image {
+    background: none;
+    border-style: none;
+    box-shadow: none;
+    color: #ffffff;
+}
+
+button {
+    padding: 6px;
+    margin-left: 3px;
+    margin-right: 3px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+button:hover {
+    background-color: rgba(245, 194, 231, 0.3);
+    border-radius: 10px;
+}
+
+button:focus {
+    box-shadow: none;
+}
+
+/* Launcher button - blue color */
+#launcher {
+    background-color: rgba(137, 180, 250, 0.8);
+    border-radius: 10px;
+}
+
+#launcher:hover {
+    background-color: rgba(137, 180, 250, 1.0);
+}
