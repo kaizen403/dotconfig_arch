@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/web-design-guidelines/SKILL.md

@@ -121,3 +121,53 @@ Kiro/User/globalStorage/kiro.kiroagent/dev_data/tokens_generated.jsonl
 
 # Submodule changes
 waybar/
+
+# Application data directories (not desktop-environment config)
+# These are runtime state / caches / credentials, not rice config
+Antigravity/
+Code/
+Code - OSS/
+Cursor/
+Kiro/
+Windsurf/
+chromium/
+mozilla/
+neo-browser/
+elecwhat/
+browser-harness-profile/
+opencode/
+.opencode/
+ai.opencode.desktop/
+rstudio/
+libreoffice/
+Codex/
+openlinear/
+@openlinear/
+kilo/
+.wrangler/
+gcloud/
+gh/
+github-copilot/
+configstore/
+Electron/
+expo-orbit/
+fireworks/
+Flipper Devices Inc/
+cliproxyapi/
+cyberstrike/
+neofetch/
+nuclei/
+uncover/
+t3code/
+vercel-plugin/
+Superset/
+neonctl/
+pnpm/
+uv/
+go/
+litellm/
+Antigravity/
+
+# Cerelestia install (managed by caelestia-cli, not our config)
+quickshell/
+caelestia/

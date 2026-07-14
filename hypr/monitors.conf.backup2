@@ -1,0 +1,49 @@
+# ========================================
+# Monitor Configuration
+# ========================================
+# Layout: Thermotrex (LEFT) | MSI G2422 (RIGHT)
+
+# --- Previous config (Lenovo setup) ---
+# Layout: Lenovo (LEFT) | Thermotrex (RIGHT)
+# monitor = DP-3,1920x1080@60,0x0,1
+# monitor = eDP-2,1920x1200@144,1920x0,1.25
+
+# Thermotrex TL140VDXP10 (eDP-2) - LEFT monitor (laptop)
+monitor = eDP-2,1920x1200@144,0x0,1.25
+
+# MSI G2422 (HDMI-A-1) - RIGHT monitor
+# Reduced to 120Hz — HDMI 1.4 cables can't sustain 144Hz, causing screen blanking
+monitor = HDMI-A-1,1920x1080@120,1536x0,1
+
+# Enable cursor warping between monitors
+cursor {
+    no_warps = false
+    enable_hyprcursor = true
+    no_hardware_cursors = true
+}
+
+# ========================================
+# Workspace Assignments
+# ========================================
+
+# Workspaces 1-5: Thermotrex (laptop/left)
+workspace = 1,monitor:eDP-2
+workspace = 2,monitor:eDP-2
+workspace = 3,monitor:eDP-2
+workspace = 4,monitor:eDP-2
+workspace = 5,monitor:eDP-2
+
+# Workspaces 6-8: MSI G2422 (right)
+workspace = 6,monitor:HDMI-A-1
+workspace = 7,monitor:HDMI-A-1
+workspace = 8,monitor:HDMI-A-1
+
+# Workspaces 9-11: Thermotrex (laptop/left)
+workspace = 9,monitor:eDP-2
+workspace = 10,monitor:eDP-2
+workspace = 11,monitor:eDP-2
+
+# --- Previous workspace assignments (Lenovo setup) ---
+# workspace = 6,monitor:DP-3
+# workspace = 7,monitor:DP-3
+# workspace = 8,monitor:DP-3

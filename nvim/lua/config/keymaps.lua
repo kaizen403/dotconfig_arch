@@ -70,6 +70,18 @@ keymap.set("n", "<C-w><right>", "<C-w>>")
 keymap.set("n", "<C-w><up>", "<C-w>+")
 keymap.set("n", "<C-w><down>", "<C-w>-")
 
+-- Shift+Up/Down for quick 10-line jumps
+keymap.set({ "n", "v" }, "<S-Up>", "10k", opts)
+keymap.set({ "n", "v" }, "<S-Down>", "10j", opts)
+keymap.set("i", "<S-Up>", "<C-o>10k", opts)
+keymap.set("i", "<S-Down>", "<C-o>10j", opts)
+
+-- Word jump with Ctrl+Left/Right
+keymap.set({ "n", "v" }, "<C-Left>", "b", opts)
+keymap.set({ "n", "v" }, "<C-Right>", "w", opts)
+keymap.set("i", "<C-Left>", "<C-o>b", opts)
+keymap.set("i", "<C-Right>", "<C-o>w", opts)
+
 -- Diagnostics
 keymap.set("n", "<C-j>", function()
 	vim.diagnostic.goto_next()

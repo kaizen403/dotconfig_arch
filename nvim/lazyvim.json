@@ -2,9 +2,10 @@
   "extras": [
 
   ],
+  "install_version": 7,
   "news": {
-    "NEWS.md": "10960",
-    "doc/news.txt": "25446"
+    "NEWS.md": "11866",
+    "doc/news.txt": "24659"
   },
-  "version": 7
+  "version": 8
 }

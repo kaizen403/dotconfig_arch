@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/teach-impeccable/SKILL.md

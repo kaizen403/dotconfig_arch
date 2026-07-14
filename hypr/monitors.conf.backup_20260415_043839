@@ -1,0 +1,49 @@
+# ========================================
+# Monitor Configuration
+# ========================================
+# Uses desc: matching — auto-detects which external monitor is plugged in.
+# Get description strings with: hyprctl monitors all
+
+# Thermotrex TL140VDXP10 (laptop display) - LEFT
+monitor = desc:Thermotrex Corporation TL140VDXP10, 1920x1200@144, 0x0, 1.25
+
+# HP P27 G5 (27" external) - RIGHT
+monitor = desc:HP Inc. HP P27 G5 CNC43120HY, 1920x1080@75, 1536x0, 1
+
+# MSI G2422 (external) - RIGHT
+# Uncomment and fill in the exact desc string when connected:
+#   1. Plug in the MSI monitor
+#   2. Run: hyprctl monitors all | grep description
+#   3. Replace DESCRIPTION_HERE with the full string (without the port name in parens)
+# monitor = desc:DESCRIPTION_HERE, 1920x1080@120, 1536x0, 1
+
+# Fallback: any unrecognized monitor gets sane defaults
+monitor = , preferred, auto, 1
+
+# Enable cursor warping between monitors
+cursor {
+    no_warps = false
+    enable_hyprcursor = true
+    no_hardware_cursors = true
+}
+
+# ========================================
+# Workspace Assignments
+# ========================================
+
+# Workspaces 1-5: Laptop (left)
+workspace = 1,monitor:eDP-2
+workspace = 2,monitor:eDP-2
+workspace = 3,monitor:eDP-2
+workspace = 4,monitor:eDP-2
+workspace = 5,monitor:eDP-2
+
+# Workspaces 6-8: External monitor (right)
+workspace = 6,monitor:HDMI-A-1
+workspace = 7,monitor:HDMI-A-1
+workspace = 8,monitor:HDMI-A-1
+
+# Workspaces 9-11: Laptop (left)
+workspace = 9,monitor:eDP-2
+workspace = 10,monitor:eDP-2
+workspace = 11,monitor:eDP-2

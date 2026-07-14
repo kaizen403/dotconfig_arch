@@ -1,7 +1,7 @@
 {
 	"preferences": {
 		"typescript": true,
-		"eslint": false,
+		"eslint": true,
 		"tailwind": true,
 		"srcDir": false,
 		"app": true,

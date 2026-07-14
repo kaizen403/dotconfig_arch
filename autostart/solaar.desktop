@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Solaar
+Comment=Logitech device manager
+Exec=/home/kaizen/.local/bin/solaar --window=hide
+Icon=input-mouse
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true

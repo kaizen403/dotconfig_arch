@@ -1,0 +1,114 @@
+datafile=/usr/share/calligra/thesaurus/thesaurus.txt
+
+[Interface]
+ResolutionX=14.1732529
+ResolutionY=14.1732529
+Rulers=false
+StatusBarShowLineNumber=true
+StatusBarShowModified=true
+StatusBarShowMouse=false
+StatusBarShowPage=true
+StatusBarShowPageSize=false
+StatusBarShowPageStyle=true
+StatusBarShowWordCount=false
+StatusBarShowZoom=true
+ViewFieldShadings=true
+ViewFormattingChars=false
+ViewFrameBorders=true
+ViewSectionBounds=false
+ViewTableBorders=true
+Zoom=133
+ZoomMode=1
+
+[MainWindow]
+1536x960 screen: Window-Maximized=true
+2 screens: Window-Maximized=true
+3 screens: Window-Maximized=true
+ko_geometry=AdnQywADAAAAAAAAAAAA8AAABfEAAARxAAAAAAAAAAD////+/////gAAAAACAAAABgAAAAAAAAAA8AAABfEAAARx
+ko_windowstate=AAAA/wAAAAD9AAAAAgAAAAAAAAAAAAAAAPwCAAAAAfsAAAAUAFMAdABlAG4AYwBpAGwAQgBvAHgAAAAAAP////8AAAC0AP///wAAAAEAAAXyAAADNPwCAAAABvsAAAAgAHMAaABhAHIAZQBkAHQAbwBvAGwAZABvAGMAawBlAHIAAAAATgAAAHsAAAB7AP////sAAAAUAE4AYQB2AGkAZwBhAHQAaQBvAG4AAAAAAP////8AAACPAP////sAAAAoAFMAbgBhAHAARwB1AGkAZABlACAAUAByAG8AcABlAHIAdABpAGUAcwAAAAAA/////wAAACQA////+wAAABQAUwB0AGEAdABpAHMAdABpAGMAcwAAAAAA/////wAAAQUA////+wAAAAoARABlAGIAdQBnAAAAAAD/////AAAAjwD////7AAAADgBNAG8AZABlAEIAbwB4AQAAAE4AAAM0AAAAiAD///4AAAAAAAADHwAAAAQAAAAEAAAACAAAAAj8AAAAAQAAAAIAAAABAAAAFgBtAGEAaQBuAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAAAAAAA==
+
+[Misc]
+Units=cm
+
+[Recent Dirs]
+OpenDialog[$e]=$HOME/Downloads,$HOME/Documents
+
+[RecentFiles]
+File1[$e]=$HOME/Downloads/MAT1001_CALCULUS-FOR-ENGINEERS_ETH_2.1_12_MAT1001-1.docx
+File10[$e]=$HOME/Downloads/CSE1008_THEORY-OF-COMPUTATION_TH_2.0_9_CSE1008 - Theory of Computation_Revision_2.0 (12 BoS).docx
+File2[$e]=$HOME/Downloads/ECE1003_DIGITAL-LOGIC-DESIGN_ETH_1.1_3_ECE1003_revised-2.docx
+File3[$e]=$HOME/Downloads/CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-1.docx
+File4[$e]=$HOME/Downloads/Assignment1.docx
+File5[$e]=$HOME/Downloads/Assignment2.docx
+File6[$e]=$HOME/Downloads/CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-2.docx
+File7[$e]=$HOME/Downloads/CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-3.docx
+File8[$e]=$HOME/Downloads/ECE2002_COMPUTER-ORGANIZATION-AND-ARCHITECTURE_TH_2.0_6_ECE2002_Computer Organization and Architecture_2.0-1.docx
+File9[$e]=$HOME/Downloads/ECE2002_COMPUTER-ORGANIZATION-AND-ARCHITECTURE_TH_2.0_6_ECE2002_Computer Organization and Architecture_2.0-2.docx
+Name1[$e]=MAT1001_CALCULUS-FOR-ENGINEERS_ETH_2.1_12_MAT1001-1.docx
+Name10[$e]=CSE1008_THEORY-OF-COMPUTATION_TH_2.0_9_CSE1008 - Theory of Computation_Revision_2.0 (12 BoS).docx
+Name2[$e]=ECE1003_DIGITAL-LOGIC-DESIGN_ETH_1.1_3_ECE1003_revised-2.docx
+Name3[$e]=CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-1.docx
+Name4[$e]=Assignment1.docx
+Name5[$e]=Assignment2.docx
+Name6[$e]=CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-2.docx
+Name7[$e]=CSE2007 - Database Management Systems_Revised_2.1 (B.Tech-PC) (1)-3.docx
+Name8[$e]=ECE2002_COMPUTER-ORGANIZATION-AND-ARCHITECTURE_TH_2.0_6_ECE2002_Computer Organization and Architecture_2.0-1.docx
+Name9[$e]=ECE2002_COMPUTER-ORGANIZATION-AND-ARCHITECTURE_TH_2.0_6_ECE2002_Computer Organization and Architecture_2.0-2.docx
+
+[Statistics]
+CharnospacesVisible=true
+CharspacesVisible=true
+EastAsianCharactersVisible=true
+FleschVisible=true
+LinesVisible=true
+SentencesVisible=true
+SyllablesVisible=true
+WordsVisible=true
+
+[Stencil Box]
+viewMode=1
+
+[calligra]
+DockerPlugins=calligra_docker_defaults,calligra_docker_stencils
+DockerPluginsDisabled=
+ShapePlugins=calligra_shape_artistictext,calligra_shape_chart,calligra_shape_formula,calligra_shape_music,calligra_shape_paths,calligra_shape_picture,calligra_shape_plugin,calligra_shape_text,calligra_shape_threed,calligra_shape_vector,calligra_shape_video
+TextEditingPlugins=calligra_textediting_autocorrect,calligra_textediting_changecase,calligra_textediting_spellcheck,calligra_textediting_thesaurus
+TextEditingPluginsDisabled=
+TextInlinePlugins=calligra_textinlineobject_variables
+ToolPlugins=calligra_tool_basicflakes,calligra_tool_defaults,karbon_tools
+ToolPluginsDisabled=
+
+[calligrawords][DockWidget Debug]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrawords][DockWidget ModeBox]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrawords][DockWidget Navigation]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrawords][DockWidget SnapGuide Properties]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrawords][DockWidget Statistics]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrawords][DockWidget StencilBox]
+Collapsed=false
+DockArea=1
+Locked=false
+
+[calligrawords][DockWidget sharedtooldocker]
+Collapsed=false
+DockArea=2
+Locked=false

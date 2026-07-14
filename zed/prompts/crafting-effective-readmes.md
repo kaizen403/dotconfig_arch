@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/crafting-effective-readmes/SKILL.md

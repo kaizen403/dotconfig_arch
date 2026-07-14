@@ -3,22 +3,31 @@ MenuBar=Disabled
 [$Version]
 update_info=dolphin_detailsmodesettings.upd:rename-leading-padding
 
+[DetailsMode]
+PreviewSize=16
+SortFoldersFirst=true
+
 [General]
+GlobalViewProps=true
+HomeUrl=file:///home/kaizen
 ShowSelectionToggle=false
-ShowStatusBar=false
+ShowStatusBar=true
+ShowZoomSlider=false
 Version=202
 ViewPropsTimestamp=2023,4,26,16,58,48.324
 
 [IconsMode]
+GridSpacing=8
 MaximumTextLines=1
-PreviewSize=112
+PreviewSize=64
 
 [InformationPanel]
+Visible=false
 dateFormat=ShortFormat
 
 [KFileDialog Settings]
 Places Icons Auto-resize=false
-Places Icons Static Size=16
+Places Icons Static Size=22
 
 [KPropertiesDialog]
 2560x1080 screen: Window-Maximized=true
@@ -31,10 +40,18 @@ IconSize=16
 ToolButtonStyle=IconOnly
 
 [PlacesPanel]
-IconSize=16
+IconSize=22
+Width=180
 
 [PreviewSettings]
 Plugins=appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,imagethumbnail,jpegthumbnail,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,opendocumentthumbnail,svgthumbnail,ffmpegthumbs
 
 [Toolbar mainToolBar]
 ToolButtonStyle=IconOnly
+
+[ViewProperties][/]
+SortFoldersFirst=true
+SortOrder=0
+SortRole=name
+ViewMode=1
+VisibleRoles=text,size,modificationtime

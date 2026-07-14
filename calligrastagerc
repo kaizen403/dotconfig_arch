@@ -1,0 +1,91 @@
+datafile=/usr/share/calligra/thesaurus/thesaurus.txt
+
+[DocumentSectionView]
+DocumentSectionViewMode=0
+
+[Interface]
+ShowAutomaticPreviewAnimationEditDocker=false
+ShowRulers=false
+Zoom=147
+ZoomMode=2
+ZoomSlidesSorter=6422625
+
+[KoPageApp/DocumentStructureDocker]
+ViewMode=Thumbnail
+
+[MainWindow]
+1536x960 screen: Window-Maximized=true
+2 screens: Window-Maximized=true
+ko_geometry=AdnQywADAAAAAAAAAAAAAAAABfEAAAOBAAAAAAAAAAD////+/////gAAAAACAAAABgAAAAAAAAAAAAAABfEAAAOB
+ko_windowstate=AAAA/wAAAAD9AAAAAgAAAAAAAAAAAAAAAPwCAAAAAfsAAAAUAFMAdABlAG4AYwBpAGwAQgBvAHgAAAAAAP////8AAAC0AP///wAAAAEAAAXyAAADNPwCAAAABPsAAAAgAHMAaABhAHIAZQBkAHQAbwBvAGwAZABvAGMAawBlAHIAAAAATgAAAHsAAAB7AP////sAAAAoAFMAbgBhAHAARwB1AGkAZABlACAAUAByAG8AcABlAHIAdABpAGUAcwAAAAAA/////wAAACQA////+wAAACoAZABvAGMAdQBtAGUAbgB0ACAAcwBlAGMAdABpAG8AbgAgAHYAaQBlAHcAAAAATgAAAMcAAACjAP////sAAAAOAE0AbwBkAGUAQgBvAHgBAAAATgAAAzQAAACIAP///gAAAAAAAAMfAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAA
+
+[Recent Dirs]
+OpenDialog[$e]=$HOME/Downloads,$HOME/Documents
+
+[RecentFiles]
+File1[$e]=$HOME/Downloads/OEMs_Connectivity_Vehicles(1).pptx
+File2[$e]=$HOME/Downloads/ADARECOG_Presentation.pptx
+File3[$e]=$HOME/Downloads/ADARECOG_Redesign.pptx
+File4[$e]=$HOME/Downloads/OEMs_Connectivity_Vehicles_Modified.pptx
+File5[$e]=$HOME/Downloads/ADARECOG_Redesign(2).pptx
+File6[$e]=$HOME/Downloads/AI-Powered_Penetration_Testing_Faster_and_Smarter_Security(1).pptx
+File7[$e]=$HOME/Downloads/module 5 and 6.pptx
+Name1[$e]=OEMs_Connectivity_Vehicles(1).pptx
+Name2[$e]=ADARECOG_Presentation.pptx
+Name3[$e]=ADARECOG_Redesign.pptx
+Name4[$e]=OEMs_Connectivity_Vehicles_Modified.pptx
+Name5[$e]=ADARECOG_Redesign(2).pptx
+Name6[$e]=AI-Powered_Penetration_Testing_Faster_and_Smarter_Security(1).pptx
+Name7[$e]=module 5 and 6.pptx
+
+[SlideShow]
+PresentationMonitor=0
+PresenterViewEnabled=false
+
+[Stencil Box]
+viewMode=1
+
+[TemplateChooserDialog]
+DetailsPaneSplitterSizes=255,244
+
+[calligra]
+DockerPlugins=calligra_docker_defaults,calligra_docker_stencils
+DockerPluginsDisabled=
+PresentationEventActionPlugins=calligrastageeventactions
+PresentationEventActionPluginsDisabled=
+ShapePlugins=calligra_shape_artistictext,calligra_shape_chart,calligra_shape_formula,calligra_shape_music,calligra_shape_paths,calligra_shape_picture,calligra_shape_plugin,calligra_shape_text,calligra_shape_threed,calligra_shape_vector,calligra_shape_video
+ShapePluginsDisabled=
+TextEditingPlugins=calligra_textediting_autocorrect,calligra_textediting_changecase,calligra_textediting_spellcheck,calligra_textediting_thesaurus
+TextEditingPluginsDisabled=
+TextInlinePlugins=calligra_textinlineobject_variables,kprvariables
+TextInlinePluginsDisabled=
+ToolPlugins=calligra_tool_basicflakes,calligra_tool_defaults,karbon_tools
+ToolPluginsDisabled=
+
+[calligrastage][DockWidget ModeBox]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrastage][DockWidget SnapGuide Properties]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrastage][DockWidget StencilBox]
+Collapsed=false
+DockArea=1
+Locked=false
+
+[calligrastage][DockWidget document section view]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[calligrastage][DockWidget sharedtooldocker]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[stage]
+PageEffectPlugins=kpr_pageeffect_barwipe,kpr_pageeffect_clockwipe,kpr_pageeffect_edgewipe,kpr_pageeffect_fade,kpr_pageeffect_iriswipe,kpr_pageeffect_matrixwipe,kpr_pageeffect_slidewipe,kpr_pageeffect_spacerotation,kpr_pageeffect_swapeffect

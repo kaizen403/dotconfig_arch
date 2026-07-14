@@ -1,4 +1,44 @@
 {
+  "agent_servers": {
+    "kilo": {
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "type": "registry"
+    },
+    "opencode": {
+      "favorite_config_option_values": {
+        "model": [
+          "github-copilot/gpt-5.5/xhigh",
+          "github-copilot/claude-opus-4.7",
+          "github-copilot/claude-sonnet-4.6/max"
+        ]
+      },
+      "type": "registry"
+    }
+  },
+  "project_panel": {
+    "dock": "right"
+  },
+  "git_panel": {
+    "dock": "right"
+  },
+  "edit_predictions": {
+    "provider": "zed"
+  },
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "outline_panel": {
+    "dock": "right"
+  },
+  "terminal": {
+    "dock": "bottom",
+    "scroll_multiplier": 0.4
+  },
   "context_servers": {
     "mcp-server-firecrawl": {
       "enabled": true,
@@ -13,15 +53,17 @@
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "ui_font_family": ".ZedSans",
   "icon_theme": "Monospace Icon Theme - Dark",
-  "features": {
-    "edit_prediction_provider": "zed"
-  },
   "agent": {
+    "dock": "left",
+    "tool_permissions": {
+      "default": "allow"
+    },
     "default_profile": "write",
-    "always_allow_tool_actions": true,
     "default_model": {
-      "provider": "copilot_chat",
-      "model": "claude-opus-4.5"
+      "effort": "high",
+      "enable_thinking": true,
+      "provider": "zed.dev",
+      "model": "claude-sonnet-4-6"
     },
     "mcp_servers": {
       "render": {
@@ -52,8 +94,8 @@
   "ui_font_size": 17.0,
   "buffer_font_size": 14,
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "supaglass",
-    "dark": "One Dark"
+    "dark": "Catppuccin Espresso (Blur)"
   }
 }

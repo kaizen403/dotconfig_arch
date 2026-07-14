@@ -441,6 +441,14 @@
     appname = "t2"
     format = "<span size="250%">%s</span>\n%b"
 
+[opencode]
+    appname = "opencode"
+    new_icon = "/home/kaizen/.config/dunst/icons/opencode.png"
+
+#[play-sound]
+#    summary = "*"
+#    script = "/home/kaizen/.config/dunst/notify-sound.sh"
+
 [urgency_critical]
     background = "#f5e0dc"
     foreground = "#1e1e2e"
@@ -449,15 +457,15 @@
     timeout = 0
 
 [urgency_low]
-    background = "#6586A380"
-    foreground = "#CCE7FFE6"
-    frame_color = "#6586A303"
+    background = "#6589A380"
+    foreground = "#CCE9FFE6"
+    frame_color = "#6589A303"
     icon = "/home/kaizen/.config/dunst/icons/hyprdots.svg"
     timeout = 5
 
 [urgency_normal]
-    background = "#3A516B80"
-    foreground = "#CCE4FFE6"
-    frame_color = "#3A516B03"
+    background = "#3A526B80"
+    foreground = "#CCE5FFE6"
+    frame_color = "#3A526B03"
     icon = "/home/kaizen/.config/dunst/icons/hyprdots.svg"
     timeout = 5

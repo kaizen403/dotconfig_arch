@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/vercel-react-best-practices/SKILL.md

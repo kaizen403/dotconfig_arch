@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/commit-work/SKILL.md

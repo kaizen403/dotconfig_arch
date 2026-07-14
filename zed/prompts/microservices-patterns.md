@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/microservices-patterns/SKILL.md

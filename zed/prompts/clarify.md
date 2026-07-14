@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/clarify/SKILL.md

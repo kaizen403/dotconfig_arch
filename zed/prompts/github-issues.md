@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/github-issues/SKILL.md

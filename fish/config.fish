@@ -75,7 +75,16 @@ end
 
 # opencode
 fish_add_path /home/kaizen/.opencode/bin
-
-string match -q "$TERM_PROGRAM" "kiro" and . (kiro --locate-shell-integration-path fish)
+# op wrapper in ~/.local/bin/op filters the startup INFO message
 
 end # Close Antigravity if/else block
+# Load API keys from gitignored secrets file
+if test -f ~/.config/fish/.secrets.fish
+    source ~/.config/fish/.secrets.fish
+end
+alias codex-desktop="~/codex-desktop-linux/codex-app/start.sh"
+
+# cyberstrike
+fish_add_path /home/kaizen/.cyberstrike/bin
+
+# Morph MCP key loaded from .secrets.fish above

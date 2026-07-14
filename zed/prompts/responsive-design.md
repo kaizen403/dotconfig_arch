@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/responsive-design/SKILL.md

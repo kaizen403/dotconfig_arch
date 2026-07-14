@@ -1,0 +1,63 @@
+datafile=/usr/share/calligra/thesaurus/thesaurus.txt
+
+[DocumentSectionView]
+DocumentSectionViewMode=0
+
+[Interface]
+ShowRulers=false
+
+[KoPageApp/DocumentStructureDocker]
+ViewMode=Thumbnail
+
+[MainWindow]
+1536x960 screen: Window-Maximized=true
+ko_geometry=AdnQywADAAAAAAAAAAAAGAAAAvQAAAOZAAAAAAAAAAD////+/////gAAAAACAAAABgAAAAAAAAAAGAAAAvQAAAOZ
+ko_windowstate=AAAA/wAAAAD9AAAAAgAAAAAAAAIfAAADNPwCAAAAAvsAAAAOAFQAbwBvAGwAQgBvAHgBAAAATgAAAzQAAAAxAP////sAAAAUAFMAdABlAG4AYwBpAGwAQgBvAHgAAAAAAP////8AAAC0AP///wAAAAEAAADVAAADNPwCAAAADPsAAAAgAFMAaABhAHAAZQAgAFAAcgBvAHAAZQByAHQAaQBlAHMAAAAAAP////8AAAAAAAAAAPsAAAAiAFMAaABhAGQAbwB3ACAAUAByAG8AcABlAHIAdABpAGUAcwAAAAAA/////wAAAAAAAAAA+wAAACQAUwBpAG0AcABsAGUAIABUAGUAeAB0ACAARQBkAGkAdABvAHIAAAAAAP////8AAAAAAAAAAPwAAABLAAAAfAAAAAAA////+gAAAAABAAAAAvsAAAAWAFMAdAB5AGwAZQBEAG8AYwBrAGUAcgEAAAAA/////wAAAAAAAAAA+wAAAC4ASwBvAFMAaABhAHAAZQBDAG8AbABsAGUAYwB0AGkAbwBuAEQAbwBjAGsAZQByAQAABGsAAAENAAAAAAAAAAD7AAAAFABMAGEAeQBlAHIAIAB2AGkAZQB3AQAAAMoAAAC0AAAAAAAAAAD7AAAAIgBTAHQAcgBvAGsAZQAgAFAAcgBvAHAAZQByAHQAaQBlAHMBAAABgQAAAKkAAAAAAAAAAPsAAAAwAEQAZQBmAGEAdQBsAHQAVABvAG8AbABBAHIAcgBhAG4AZwBlAFcAaQBkAGcAZQB0AQAAAi0AAAB+AAAAAAAAAAD7AAAAIgBEAGUAZgBhAHUAbAB0AFQAbwBvAGwAVwBpAGQAZwBlAHQBAAACrgAAAI4AAAAAAAAAAPsAAAAqAFMAbgBhAHAARwB1AGkAZABlAEMAbwBuAGYAaQBnAFcAaQBkAGcAZQB0AQAAAz8AAACAAAAAAAAAAAD7AAAAIABzAGgAYQByAGUAZAB0AG8AbwBsAGQAbwBjAGsAZQByAQAAAE4AAAHUAAAAewD////7AAAAKABTAG4AYQBwAEcAdQBpAGQAZQAgAFAAcgBvAHAAZQByAHQAaQBlAHMAAAAAAP////8AAAAkAP////sAAAAqAGQAbwBjAHUAbQBlAG4AdAAgAHMAZQBjAHQAaQBvAG4AIAB2AGkAZQB3AQAAAiMAAAFfAAAAowD///8AAAAAAAADNAAAAAQAAAAEAAAACAAAAAj8AAAAAQAAAAIAAAABAAAAFgBtAGEAaQBuAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAAAAAAA==
+
+[Recent Dirs]
+OpenDialog[$e]=$HOME/Downloads,$HOME/Documents
+
+[RecentFiles]
+File1[$e]=$HOME/Downloads/Practice_Questions.pdf
+File2[$e]=$HOME/Downloads/rishi_assignment.pdf
+Name1[$e]=Practice_Questions.pdf
+Name2[$e]=rishi_assignment.pdf
+
+[Stencil Box]
+viewMode=1
+
+[calligra]
+DockerPlugins=calligra_docker_defaults,calligra_docker_stencils
+DockerPluginsDisabled=
+ShapePlugins=calligra_shape_artistictext,calligra_shape_chart,calligra_shape_formula,calligra_shape_music,calligra_shape_paths,calligra_shape_picture,calligra_shape_plugin,calligra_shape_text,calligra_shape_threed,calligra_shape_vector,calligra_shape_video
+ShapePluginsDisabled=
+TextEditingPlugins=calligra_textediting_autocorrect,calligra_textediting_changecase,calligra_textediting_spellcheck,calligra_textediting_thesaurus
+TextEditingPluginsDisabled=
+TextInlinePlugins=calligra_textinlineobject_variables
+ToolPlugins=calligra_tool_basicflakes,calligra_tool_defaults,karbon_tools
+ToolPluginsDisabled=
+
+[karbon][DockWidget SnapGuide Properties]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[karbon][DockWidget StencilBox]
+Collapsed=false
+DockArea=1
+Locked=false
+
+[karbon][DockWidget ToolBox]
+Collapsed=false
+DockArea=1
+Locked=false
+
+[karbon][DockWidget document section view]
+Collapsed=false
+DockArea=2
+Locked=false
+
+[karbon][DockWidget sharedtooldocker]
+Collapsed=false
+DockArea=2
+Locked=false

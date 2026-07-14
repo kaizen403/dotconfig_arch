@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/writing-clearly-and-concisely/SKILL.md

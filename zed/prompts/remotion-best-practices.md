@@ -1,0 +1,1 @@
+/home/kaizen/.agents/skills/remotion-best-practices/SKILL.md

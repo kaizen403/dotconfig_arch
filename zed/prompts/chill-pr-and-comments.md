@@ -1,0 +1,1 @@
+/home/kaizen/.config/opencode/skills/chill-pr-and-comments/SKILL.md

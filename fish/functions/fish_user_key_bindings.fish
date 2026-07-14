@@ -7,7 +7,9 @@ function fish_user_key_bindings
 
     # prevent iTerm2 from closing when typing Ctrl-D (EOF)
     bind \cd delete-char
+
+    # ESC to cancel command line
+    bind \e 'commandline -f cancel'
 end
 
-# Optional: source the key bindings directly if needed
 source ~/.config/fish/functions/fzf_key_bindings.fish

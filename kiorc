@@ -1,3 +1,3 @@
 [Confirmations]
 ConfirmDelete=false
-ConfirmEmptyTrash=true
+ConfirmEmptyTrash=false

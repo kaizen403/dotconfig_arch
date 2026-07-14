@@ -7,3 +7,4 @@ x-scheme-handler/https=firefox.desktop
 text/html=firefox.desktop
 x-scheme-handler/cloudflare-warp=cloudflare-warp.desktop
 application/x-gnome-saved-search=org.gnome.Nautilus.desktop
+x-scheme-handler/openlinear=openlinear-desktop-handler.desktop
